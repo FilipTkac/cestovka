@@ -3,7 +3,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 
 /* ==================== CSS PREMENNÉ ==================== */
-
+ 
 :root {
   /* Farby */
   --primarna: #2563eb;
@@ -13,109 +13,122 @@
   --text-stredny: #6b7280;
   --pozadie-biela: #ffffff;
   --pozadie-svetla: #f9fafb;
-
-
+ 
+ 
   --font-nadpisy: 'Montserrat', sans-serif;
   --font-body: 'Open Sans', sans-serif;
-
+ 
   --medzera-s: 1rem;
   --medzera-m: 1.5rem;
   --medzera-l: 2rem;
   --medzera-x: 3rem;
 }
-
+ 
 body{
   font-family: var(--font-body);
   font-size: 1rem;
   background-color: var(--pozadie-biela);
   color: var(--text-tmavy);
 }
-
+ 
 ul{
   list-style: none;
   padding: 0;
   margin: 0;
 }
-
+ 
 a{
   text-decoration: none;
   color: inherit;
 }
-
+ 
 h1,h2,h3{
   font-family: var(--font-nadpisy);
   margin: 0;
 }
-
-
+ 
+ 
 /* ==================== HLAVIČKA ==================== */
-
+ 
 .hlavicka{
-  background-color: var(--primarna);
-  color: var(--pozadie-svetla);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1rem;
-  padding: var(--medzera-s);
-
+ 
+    background-color: var(--primarna);
+    color: var(--pozadie-biela);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--medzera-s);
+    padding: var(--medzera-m) 0;
 }
-
-/* ==================== NAVIGÁCIA ==================== */
-.navigacia_polozka {
-    font-weight: 700;
+ 
+.navigacia__zoznam{
+ 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--medzera-l);
+   
+}
+ 
+.navigacia__odkaz:hover{
+ 
+    background-color: #163085;
+}
+ 
+.navigacia__odkaz{
+    font-weight: 600;
     padding: 0.5rem var(--medzera-m);
     border-radius: 4px;
-    transition: background-color 0.3s;
+    transition: var(--primarna-tmava);
 }
-
-.navigacia__zoznam{
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1rem;
-  gap: var(--medzera-m);
+ 
+.navigacia{
+ 
+    margin: var(--medzera-m);
 }
-
-.navigacia__odkaz{
-font-weight: 600;
-padding: .5rem var(--medzera-m);
-border-radius: 4px;
-transition: var(--primarna-tmava) 0.3s;
-
-}
-
-.navigacia__odkaz:hover{
-  background-color: var(--primarna-tmava);
-}
-
+ 
+ 
+ 
+ 
+/* Hero Sekcia */
+ 
 .hero{
-  background: linear-gradient(135deg, var(--primarna), var(--primarna-tmava));
-  padding: var(--medzera-x);
-  text-align: center;
-
+ 
+    color: var(--pozadie-biela);
+    background: linear-gradient(135deg, var(--primarna), var(--primarna-tmava));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--medzera-s);
+    padding: var(--medzera-m);
 }
-
-.hero__nadpis{
-  font-size: 2rem;
-  margin-bottom: var(--medzera-m);
-
-}
-
-.hero__odstavec{
-  font-size: 1.125rem;
-  margin-bottom: var(--medzera-l);
-
-}
-
+ 
 .tlacidlo{
-  background-color: var(--akcent);
-  padding: .75rem var(--medzera-m);
-  border-radius: 6px;
-  font-weight: 600;
-  transition: all 0.3s;
+ 
+    background-color: var(--akcent);
+    padding: 0.45rem var(--medzera-m);
+    border-radius: 4px;
+    font-weight: 600;
+    transition: all, 0.3s;
 }
-
+ 
 .tlacidlo:hover{
-  background-color: #ff8229;
+ 
+    background-color: #ad4d08;
+ 
+}
+ 
+ 
+.dovody__nadpis {
+    text-align: center;
+}
+ 
+.vyhody {
+ 
+}
+ 
+.vyhoda {
+    background-color: var(--pozadie-biela);
+    padding: var(--medzera-m);
+    box-shadow: 0 2px 8px rgb(0,0,0,0.1);
 }
