@@ -15,14 +15,20 @@
   --pozadie-svetla: #f9fafb;
  
  
+  /* Fonts */
   --font-nadpisy: 'Montserrat', sans-serif;
   --font-body: 'Open Sans', sans-serif;
  
+ 
+    /* Medzery */
   --medzera-s: 1rem;
   --medzera-m: 1.5rem;
   --medzera-l: 2rem;
   --medzera-x: 3rem;
 }
+ 
+ 
+ 
  
 body{
   font-family: var(--font-body);
@@ -110,6 +116,7 @@ h1,h2,h3{
     border-radius: 4px;
     font-weight: 600;
     transition: all, 0.3s;
+    color: white;
 }
  
 .tlacidlo:hover{
@@ -119,12 +126,40 @@ h1,h2,h3{
 }
  
  
-.dovody__nadpis {
-    text-align: center;
+ 
+ 
+/* sekcia Sekcia */
+ 
+ 
+.sekcia {
+ background-color: var(--pozadie-svetla);
+ padding: var(--medzera-x) 0;
 }
  
-.vyhody {
+.sekcia__nadpis {
+    text-align: center;
+    padding-bottom: var(--medzera-x);
+   
+}
  
+ 
+.kontajner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--medzera-s);
+}
+ 
+ 
+ 
+ 
+ 
+ 
+/* vyhody Sekcia */
+ 
+.vyhody {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--medzera-m);
 }
  
 .vyhoda {
@@ -132,3 +167,51 @@ h1,h2,h3{
     padding: var(--medzera-m);
     box-shadow: 0 2px 8px rgb(0,0,0,0.1);
 }
+ 
+.vyhoda:hover {
+    transform: translateY(-4px);
+}
+ 
+ 
+.vyhoda__nazov {
+    color: var(--primarna);
+}
+ 
+ 
+.vyhoda__text {
+    color: var(--text-stredny);
+}
+/*==================== DESTINACIA SEKCIA ==================== */
+ 
+.destinacie {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--medzera-m);
+}
+ 
+.destinacia {
+     background-color: var(--pozadie-biela);
+    padding: var(--medzera-m);
+    box-shadow: 0 2px 8px rgb(0,0,0,0.1);
+}
+ 
+ 
+.destinacia__nazov {
+ color: black;
+font-weight: 700;
+}
+ 
+ 
+.destinacia__text {
+    color: var(--text-stredny);
+}
+ 
+ 
+.destinacia__cena {
+    color: var(--akcent);
+    font-weight: 600;
+    font-size: large;
+    padding: var(--medzera-s);
+}
+ 
+ 
